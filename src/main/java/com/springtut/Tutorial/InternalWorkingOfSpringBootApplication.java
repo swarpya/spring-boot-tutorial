@@ -1,5 +1,6 @@
 package com.springtut.Tutorial;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -13,9 +14,10 @@ public class InternalWorkingOfSpringBootApplication implements CommandLineRunner
     }
 
 
-    private RazorpayPaymentService paymentService;
+//    @Autowired
+    private final PaymentService paymentService;
 
-    public InternalWorkingOfSpringBootApplication(RazorpayPaymentService paymentService) {
+    public InternalWorkingOfSpringBootApplication(PaymentService paymentService) {
         this.paymentService = paymentService;
     }
 
